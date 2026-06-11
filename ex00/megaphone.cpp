@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cctype>
 
 int main(int ac, char **av)
 {
@@ -11,7 +12,7 @@ int main(int ac, char **av)
 		return (0);
 	}
 	i = 1;
-	while (i <= ac)
+	while (i < ac)
 	{
 		j = 0;
 		while (av[i] && av[i][j])
